@@ -3,210 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Blades of Brim - Free Download</title>
-    <!-- Font Awesome Icons (optional) -->
+    <title>Hill Climb Racing 2 - Free Download</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
-            background: #f4f7fc;
-            color: #1e2a3e;
-            padding: 20px;
-        }
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-        /* banner wrappers - dimensions will be applied via inline style from config */
-        .top-banner-wrapper {
-            display: flex;
-            justify-content: center;
-            margin-bottom: 30px;
-        }
-        .top-banner {
-            display: block;
-            overflow: hidden;
-            border-radius: 20px;
-            box-shadow: 0 6px 14px rgba(0,0,0,0.1);
-        }
-        .top-banner img, .bottom-banner img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-        .bottom-banner-wrapper {
-            display: flex;
-            justify-content: center;
-            margin-top: 30px;
-            margin-bottom: 20px;
-        }
-        .bottom-banner {
-            display: block;
-            overflow: hidden;
-            border-radius: 20px;
-            box-shadow: 0 6px 14px rgba(0,0,0,0.1);
-        }
-        /* game card */
-        .game-card {
-            background: white;
-            border-radius: 36px;
-            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.12);
-            padding: 30px;
-            margin: 20px 0;
-        }
-        .game-layout {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 32px;
-            align-items: flex-start;
-        }
-        .game-cover {
-            flex: 0 0 220px;
-        }
-        .game-cover img {
-            width: 100%;
-            border-radius: 28px;
-            box-shadow: 0 12px 25px -8px rgba(0,0,0,0.2);
-            background: #eef2ff;
-        }
-        .game-details {
-            flex: 1;
-        }
-        .game-title {
-            font-size: 2rem;
-            font-weight: 800;
-            background: linear-gradient(135deg, #0f2b3d, #1f6392);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            margin-bottom: 10px;
-        }
-        .rating-box {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 20px;
-        }
-        .stars {
-            color: #fbbf24;
-            font-size: 1.25rem;
-            letter-spacing: 2px;
-        }
-        .rating-text {
-            background: #eef2ff;
-            padding: 4px 14px;
-            border-radius: 40px;
-            font-weight: 600;
-        }
-        .info-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-            background: #f8fafc;
-            padding: 16px 22px;
-            border-radius: 28px;
-            margin: 22px 0;
-        }
-        .info-item {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-        .info-item i {
-            width: 26px;
-            color: #3b82f6;
-            font-size: 1.2rem;
-        }
-        .download-btn {
-            background: linear-gradient(95deg, #0f2b3d, #1f6392);
-            border: none;
-            color: white;
-            font-size: 1.3rem;
-            font-weight: 700;
-            padding: 14px 32px;
-            border-radius: 60px;
-            width: 100%;
-            max-width: 320px;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-            box-shadow: 0 10px 20px -5px rgba(0,0,0,0.2);
-            transition: 0.2s;
-            margin-top: 12px;
-        }
-        .download-btn:disabled {
-            opacity: 0.6;
-            cursor: not-allowed;
-        }
-        .countdown-area {
-            margin-top: 16px;
-        }
-        .countdown-message {
-            background: #fff3e3;
-            display: inline-block;
-            padding: 6px 18px;
-            border-radius: 40px;
-            font-size: 0.9rem;
-            font-weight: 500;
-            color: #c2410c;
-        }
-        .full-description {
-            margin-top: 32px;
-            padding-top: 20px;
-            border-top: 2px solid #e2edf7;
-        }
-        .full-description h3 {
-            font-size: 1.3rem;
-            margin-bottom: 12px;
-        }
-        .full-description p {
-            line-height: 1.6;
-            color: #2c3e4e;
-        }
-        footer {
-            text-align: center;
-            font-size: 0.7rem;
-            color: #7c8b9f;
-            margin-top: 30px;
-        }
-        @media (max-width: 700px) {
-            .game-layout { flex-direction: column; align-items: center; text-align: center; }
-            .info-grid { justify-content: center; }
-            .download-btn { margin-left: auto; margin-right: auto; }
-        }
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Segoe UI',Roboto,sans-serif;background:#f4f7fc;color:#1e2a3e;padding:20px;}
+        .container{max-width:1100px;margin:0 auto;}
+        .top-banner-wrapper,.bottom-banner-wrapper{display:flex;justify-content:center;}
+        .top-banner-wrapper{margin-bottom:30px;}
+        .bottom-banner-wrapper{margin-top:30px;margin-bottom:20px;}
+        .game-card{background:white;border-radius:36px;box-shadow:0 20px 35px -12px rgba(0,0,0,0.12);padding:30px;margin:20px 0;}
+        .game-layout{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start;}
+        .game-cover{flex:0 0 220px;}
+        .game-cover img{width:100%;border-radius:28px;box-shadow:0 12px 25px -8px rgba(0,0,0,0.2);background:#eef2ff;}
+        .game-details{flex:1;}
+        .game-title{font-size:2rem;font-weight:800;background:linear-gradient(135deg,#0f2b3d,#1f6392);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px;}
+        .rating-box{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap;}
+        .stars{color:#fbbf24;font-size:1.25rem;letter-spacing:2px;}
+        .rating-text{background:#eef2ff;padding:4px 14px;border-radius:40px;font-weight:600;}
+        .info-grid{display:flex;flex-wrap:wrap;gap:20px;background:#f8fafc;padding:16px 22px;border-radius:28px;margin:22px 0;}
+        .info-item{display:flex;align-items:center;gap:12px;}
+        .info-item i{width:26px;color:#3b82f6;font-size:1.2rem;}
+        .download-btn{background:linear-gradient(95deg,#0f2b3d,#1f6392);border:none;color:white;font-size:1.3rem;font-weight:700;padding:14px 32px;border-radius:60px;width:100%;max-width:320px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:12px;box-shadow:0 10px 20px -5px rgba(0,0,0,0.2);transition:0.2s;margin-top:12px;}
+        .download-btn:disabled{opacity:0.6;cursor:not-allowed;}
+        .countdown-area{margin-top:16px;}
+        .countdown-message{background:#fff3e3;display:inline-block;padding:6px 18px;border-radius:40px;font-size:0.9rem;font-weight:500;color:#c2410c;}
+        .full-description{margin-top:32px;padding-top:20px;border-top:2px solid #e2edf7;}
+        .full-description h3{font-size:1.3rem;margin-bottom:12px;}
+        .full-description p{line-height:1.6;color:#2c3e4e;}
+        footer{text-align:center;font-size:0.7rem;color:#7c8b9f;margin-top:30px;}
+        @media (max-width:700px){.game-layout{flex-direction:column;align-items:center;text-align:center;}.info-grid{justify-content:center;}.download-btn{margin-left:auto;margin-right:auto;}}
     </style>
 </head>
 <body>
 <div class="container">
-    <!-- ========================================== -->
-    <!-- TOP BANNER (dimensions editable below)      -->
-    <!-- ========================================== -->
     <div class="top-banner-wrapper" id="topBannerWrapper"></div>
-
-    <!-- MAIN GAME CARD -->
     <div class="game-card">
         <div class="game-layout">
             <div class="game-cover">
                 <img id="gameCoverImg" src="" alt="Game Cover">
             </div>
             <div class="game-details">
-                <h1 class="game-title" id="gameTitleText">Blades of Brim</h1>
+                <h1 class="game-title" id="gameTitleText">Hill Climb Racing 2</h1>
                 <div class="rating-box">
                     <div class="stars" id="starRating">★★★★☆</div>
-                    <div class="rating-text" id="ratingValue">4.2 (8300)</div>
+                    <div class="rating-text" id="ratingValue">3.9 (4,234,185)</div>
                 </div>
                 <div class="info-grid">
-                    <div class="info-item"><i class="fab fa-android"></i> <span>Android:</span> <strong id="androidVer">6.0+</strong></div>
-                    <div class="info-item"><i class="fas fa-code-branch"></i> <span>Version:</span> <strong id="appVersion">2.22.39</strong></div>
-                    <div class="info-item"><i class="fas fa-database"></i> <span>Size:</span> <strong id="fileSize">173.6 Mb</strong></div>
+                    <div class="info-item"><i class="fab fa-android"></i> <span>Android:</span> <strong id="androidVer">7.0+</strong></div>
+                    <div class="info-item"><i class="fas fa-code-branch"></i> <span>Version:</span> <strong id="appVersion">1.72.3</strong></div>
+                    <div class="info-item"><i class="fas fa-database"></i> <span>Size:</span> <strong id="fileSize">354.1 Mb</strong></div>
                 </div>
                 <button class="download-btn" id="downloadBtn">
                     <i class="fas fa-download"></i> DOWNLOAD NOW
@@ -216,91 +62,89 @@
         </div>
         <div class="full-description">
             <h3><i class="fas fa-scroll"></i> FULL DESCRIPTION</h3>
-            <p id="fullDescriptionText">Blades of Brim (MOD, Unlimited Money) - a colorful runner...</p>
+            <p id="fullDescriptionText">Hill Climb Racing 2 - ultimate off-road racing game...</p>
         </div>
     </div>
-
-    <!-- ========================================== -->
-    <!-- BOTTOM BANNER (dimensions editable below)   -->
-    <!-- ========================================== -->
     <div class="bottom-banner-wrapper" id="bottomBannerWrapper"></div>
     <footer>© GameHub | Safe & Fast Downloads</footer>
 </div>
 
 <script>
     // ============================================================
-    // ==================   EDIT YOUR DATA HERE   =================
-    // ============================================================
-    // 🔍 Use these unique keywords to search for each setting.
+    // ========== EDIT YOUR DATA HERE - SEARCH THESE KEYWORDS =====
     // ============================================================
 
-    // ---------- BANNER DIMENSIONS (width & height in pixels) ----------
-    // SEARCH: EDIT_BANNER_TOP_SIZE
-    // Example: "first number = width, second number = height"  e.g., 770x80
-    const TOP_BANNER_WIDTH = 120;    // change this number to adjust top banner width
-    const TOP_BANNER_HEIGHT = 60;    // change this number to adjust top banner height
-
-    // SEARCH: EDIT_BANNER_BOTTOM_SIZE
-    const BOTTOM_BANNER_WIDTH = 120; // bottom banner width (pixels)
-    const BOTTOM_BANNER_HEIGHT = 60; // bottom banner height (pixels)
-
-    // ---------- TOP BANNER IMAGE & LINK (local file or URL) ----------
+    // ----- BANNER OPTION 1: FULL HTML CODE (for Adsterra etc.) -----
+    // SEARCH: EDIT_TOP_BANNER_HTML
+    // ✅ Use SINGLE QUOTES ' ' because HTML contains double quotes
+    // ✅ Leave empty '' if you want to use simple image+link (Option 2)
+    const TOP_BANNER_HTML = '';   // Paste your HTML banner here, e.g. '<a href="https://link.com"><img src="..."></a>'
+    
+    // SEARCH: EDIT_BOTTOM_BANNER_HTML
+    const BOTTOM_BANNER_HTML = ''; // Paste bottom banner HTML here
+    
+    // ----- BANNER OPTION 2: SIMPLE IMAGE + LINK (used if HTML above is empty) -----
     // SEARCH: EDIT_TOP_BANNER_IMAGE
-    // Put your image file name (e.g., "top-banner.jpg") or full URL
-    const TOP_BANNER_IMAGE = "PNG 120x60 px.png";   // <-- change to your local image filename
-
+    // ⚠️ If filename has spaces, replace space with %20
+    // Example: "PNG%20120x60%20px.png"  (space becomes %20)
+    const TOP_BANNER_IMAGE = "PNG%20120x60%20px.png";   // Fixed space encoding
+    
     // SEARCH: EDIT_TOP_BANNER_LINK
-    // Where the top banner clicks to (optional, leave empty "" for no link)
-    const TOP_BANNER_CLICK_URL = '<a href="https://YOUR-AD-LINK-HERE.com" rel="nofollow"><img alt="banner" src="https://landings-cdn.adsterratech.com/referralBanners/png/120%20x%2060%20px.png" /></a>';
-
-    // ---------- BOTTOM BANNER IMAGE & LINK ----------
+    const TOP_BANNER_LINK = "https://your-ad-link.com";  // Simple URL, not HTML
+    
     // SEARCH: EDIT_BOTTOM_BANNER_IMAGE
-    const BOTTOM_BANNER_IMAGE = "PNG 120x60 px.png"; // local file or URL
-
+    const BOTTOM_BANNER_IMAGE = "PNG%20120x60%20px.png";
+    
     // SEARCH: EDIT_BOTTOM_BANNER_LINK
-    const BOTTOM_BANNER_CLICK_URL = '<a href="https://YOUR-AD-LINK-HERE.com" rel="nofollow"><img alt="banner" src="https://landings-cdn.adsterratech.com/referralBanners/png/120%20x%2060%20px.png" /></a>';
-
-    // ---------- GAME INFORMATION ----------
+    const BOTTOM_BANNER_LINK = "https://your-ad-link.com";
+    
+    // ----- BANNER DIMENSIONS (width & height in pixels) -----
+    // SEARCH: EDIT_BANNER_TOP_SIZE
+    const TOP_BANNER_WIDTH = 120;
+    const TOP_BANNER_HEIGHT = 60;
+    
+    // SEARCH: EDIT_BANNER_BOTTOM_SIZE
+    const BOTTOM_BANNER_WIDTH = 120;
+    const BOTTOM_BANNER_HEIGHT = 60;
+    
+    // ----- GAME INFORMATION -----
     // SEARCH: EDIT_GAME_TITLE
     const GAME_TITLE = "Hill Climb Racing 2 (MOD, Unlimited Money)";
-
-    // SEARCH: EDIT_GAME_RATING   (format: "4.2 (8300)")
+    
+    // SEARCH: EDIT_GAME_RATING
     const GAME_RATING = "3.9 (4,234,185)";
-
+    
     // SEARCH: EDIT_ANDROID_VERSION
     const ANDROID_VERSION = "7.0+";
-
+    
     // SEARCH: EDIT_APP_VERSION
     const APP_VERSION = "1.72.3";
-
+    
     // SEARCH: EDIT_FILE_SIZE
     const FILE_SIZE = "354.1 Mb";
-
-    // SEARCH: EDIT_GAME_COVER_IMAGE   (local file or URL)
-    const GAME_COVER_IMAGE = "download.jpg";   // put your cover image filename
-
+    
+    // SEARCH: EDIT_GAME_COVER_IMAGE
+    const GAME_COVER_IMAGE = "download.jpg";   // Make sure this file is in the same folder
+    
     // SEARCH: EDIT_FULL_DESCRIPTION
-    const FULL_DESCRIPTION = `Hill Climb Racing is back, bigger, better and it’s even funner?! Join millions of players from around the world in this action packed car racing game with realistic physics!
+    const FULL_DESCRIPTION = `Hill Climb Racing is back, bigger, better and it's even funner?! Join millions of players from around the world in this action packed car racing game with realistic physics!
 
-Hill Climb Racing 2 is the ultimate off-road car racing game where physics, skill, and fun collide! Jump into thrilling multiplayer races, master crazy stunt challenges, and conquer steep hills in the most addictive free racing game ever made. Race your way to victory across unique terrains, upgrade your cars, and show your driving style to the world!
-`;
-
-    // ---------- AD & DOWNLOAD LINKS (IMPORTANT FOR INCOME) ----------
+Hill Climb Racing 2 is the ultimate off-road car racing game where physics, skill, and fun collide! Jump into thrilling multiplayer races, master crazy stunt challenges, and conquer steep hills in the most addictive free racing game ever made. Race your way to victory across unique terrains, upgrade your cars, and show your driving style to the world!`;
+    
+    // ----- AD & DOWNLOAD LINKS (IMPORTANT FOR INCOME) -----
     // SEARCH: EDIT_AD_REDIRECT_URL
-    // This is the FIRST link user sees when clicking DOWNLOAD (your ad network link)
-    const AD_REDIRECT_URL = "https://www.profitablecpmratenetwork.com/vw9gvcdb8?key=cc00aca70c6917e373cb6719f23d891b";   // <-- CHANGE THIS
-
+    // First redirect (your ad network link)
+    const AD_REDIRECT_URL = "https://www.profitablecpmratenetwork.com/vw9gvcdb8?key=cc00aca70c6917e373cb6719f23d891b";
+    
     // SEARCH: EDIT_FINAL_DOWNLOAD_URL
-    // After ad and 5 sec countdown, user goes to this link (APK / PDF / any file)
-    const FINAL_DOWNLOAD_URL = "https://www.mediafire.com/file/c7kv2a8n6b69w2v/HCR2_1.72.3_MOD.apk/file";      // <-- CHANGE THIS
-
+    // Final APK/PDF link after countdown
+    const FINAL_DOWNLOAD_URL = "https://www.mediafire.com/file/c7kv2a8n6b69w2v/HCR2_1.72.3_MOD.apk/file";
+    
     // ============================================================
     // ================ DO NOT EDIT BELOW THIS LINE ===============
     // ============================================================
-
-    // Apply all settings to the page
+    
     function applySettings() {
-        // Game info
         document.getElementById("gameTitleText").innerText = GAME_TITLE;
         document.getElementById("ratingValue").innerText = GAME_RATING;
         document.getElementById("androidVer").innerText = ANDROID_VERSION;
@@ -308,33 +152,52 @@ Hill Climb Racing 2 is the ultimate off-road car racing game where physics, skil
         document.getElementById("fileSize").innerText = FILE_SIZE;
         document.getElementById("gameCoverImg").src = GAME_COVER_IMAGE || "https://placehold.co/400x400?text=Cover";
         document.getElementById("fullDescriptionText").innerText = FULL_DESCRIPTION;
-
-        // Update star rating based on rating number (e.g., 4.2)
+        
         const ratingMatch = GAME_RATING.match(/(\d+\.?\d*)/);
-        let ratingVal = ratingMatch ? parseFloat(ratingMatch[0]) : 4.2;
+        let ratingVal = ratingMatch ? parseFloat(ratingMatch[0]) : 3.9;
         const fullStars = Math.floor(ratingVal);
         const hasHalf = (ratingVal - fullStars) >= 0.5;
         let starHtml = "★".repeat(fullStars);
         if (hasHalf) starHtml += "½";
         starHtml += "☆".repeat(5 - fullStars - (hasHalf ? 1 : 0));
         document.getElementById("starRating").innerHTML = starHtml;
-
-        // Render top banner with custom dimensions
-        renderBanner("topBannerWrapper", TOP_BANNER_IMAGE, TOP_BANNER_CLICK_URL, TOP_BANNER_WIDTH, TOP_BANNER_HEIGHT, "top-banner");
-        // Render bottom banner
-        renderBanner("bottomBannerWrapper", BOTTOM_BANNER_IMAGE, BOTTOM_BANNER_CLICK_URL, BOTTOM_BANNER_WIDTH, BOTTOM_BANNER_HEIGHT, "bottom-banner");
+        
+        // Render banners: prefer HTML code, fallback to image+link
+        renderBannerWithFallback("topBannerWrapper", TOP_BANNER_HTML, TOP_BANNER_IMAGE, TOP_BANNER_LINK, TOP_BANNER_WIDTH, TOP_BANNER_HEIGHT, "top-banner");
+        renderBannerWithFallback("bottomBannerWrapper", BOTTOM_BANNER_HTML, BOTTOM_BANNER_IMAGE, BOTTOM_BANNER_LINK, BOTTOM_BANNER_WIDTH, BOTTOM_BANNER_HEIGHT, "bottom-banner");
     }
-
-    function renderBanner(wrapperId, imgSrc, clickUrl, width, height, className) {
+    
+    function renderBannerWithFallback(wrapperId, htmlCode, imgSrc, linkUrl, width, height, className) {
         const wrapper = document.getElementById(wrapperId);
         if (!wrapper) return;
         wrapper.innerHTML = "";
+        
+        // If HTML banner code is provided, use it directly
+        if (htmlCode && htmlCode.trim() !== "") {
+            const tempDiv = document.createElement('div');
+            tempDiv.innerHTML = htmlCode;
+            const bannerElement = tempDiv.firstChild;
+            if (bannerElement) {
+                // Apply dimensions to the outer element
+                if (bannerElement.style) {
+                    bannerElement.style.display = "block";
+                    bannerElement.style.width = width + "px";
+                    bannerElement.style.height = height + "px";
+                }
+                wrapper.appendChild(bannerElement);
+            } else {
+                wrapper.innerHTML = `<div style="width:${width}px; height:${height}px; background:#ddd; border-radius:16px; display:flex; align-items:center; justify-content:center;">Invalid HTML banner</div>`;
+            }
+            return;
+        }
+        
+        // Fallback: simple image + link
         if (!imgSrc || imgSrc.trim() === "") {
-            wrapper.innerHTML = `<div style="width:${width}px; height:${height}px; background:#ddd; border-radius:16px; display:flex; align-items:center; justify-content:center; color:#666;">No banner image</div>`;
+            wrapper.innerHTML = `<div style="width:${width}px; height:${height}px; background:#ddd; border-radius:16px; display:flex; align-items:center; justify-content:center; color:#666;">No banner</div>`;
             return;
         }
         const link = document.createElement("a");
-        link.href = clickUrl && clickUrl.trim() !== "" ? clickUrl : "#";
+        link.href = linkUrl && linkUrl.trim() !== "" ? linkUrl : "#";
         link.target = "_blank";
         link.rel = "noopener noreferrer";
         link.style.display = "block";
@@ -350,33 +213,30 @@ Hill Climb Racing 2 is the ultimate off-road car racing game where physics, skil
         link.appendChild(img);
         wrapper.appendChild(link);
     }
-
-    // Download flow: ad redirect -> return -> countdown -> final download
+    
+    // Download flow (unchanged, works perfectly)
     let countdownInterval = null;
     let countdownActive = false;
     const downloadBtn = document.getElementById("downloadBtn");
     const countdownDiv = document.getElementById("countdownArea");
-
+    
     function clearCountdown() {
-        if (countdownInterval) {
-            clearInterval(countdownInterval);
-            countdownInterval = null;
-        }
+        if (countdownInterval) clearInterval(countdownInterval);
         countdownActive = false;
         downloadBtn.disabled = false;
         countdownDiv.innerHTML = "";
     }
-
+    
     function proceedToFinal() {
         if (FINAL_DOWNLOAD_URL && FINAL_DOWNLOAD_URL.trim() !== "") {
             window.location.href = FINAL_DOWNLOAD_URL;
         } else {
-            countdownDiv.innerHTML = `<div class="countdown-message">⚠️ Final download link missing (edit FINAL_DOWNLOAD_URL in code)</div>`;
+            countdownDiv.innerHTML = `<div class="countdown-message">⚠️ Final download link missing</div>`;
         }
         clearCountdown();
         sessionStorage.removeItem("pendingAdVisit");
     }
-
+    
     function startCountdown(seconds = 5) {
         if (countdownActive) return;
         countdownActive = true;
@@ -387,16 +247,13 @@ Hill Climb Racing 2 is the ultimate off-road car racing game where physics, skil
             remaining--;
             if (remaining <= 0) {
                 clearInterval(countdownInterval);
-                countdownInterval = null;
-                countdownDiv.innerHTML = `<div class="countdown-message">🔁 Redirecting now...</div>`;
                 proceedToFinal();
             } else {
                 countdownDiv.innerHTML = `<div class="countdown-message">⏳ Return to this tab – downloading in ${remaining} seconds...</div>`;
             }
         }, 1000);
     }
-
-    // Detect when user comes back from ad tab
+    
     document.addEventListener("visibilitychange", () => {
         if (document.visibilityState === "visible") {
             const pending = sessionStorage.getItem("pendingAdVisit");
@@ -406,29 +263,26 @@ Hill Climb Racing 2 is the ultimate off-road car racing game where physics, skil
             }
         }
     });
-
+    
     downloadBtn.addEventListener("click", () => {
         if (countdownActive) {
-            countdownDiv.innerHTML = `<div class="countdown-message">Please wait, download in progress...</div>`;
+            countdownDiv.innerHTML = `<div class="countdown-message">Please wait...</div>`;
             return;
         }
         if (!AD_REDIRECT_URL || AD_REDIRECT_URL.trim() === "") {
-            countdownDiv.innerHTML = `<div class="countdown-message">❌ Ad redirect link not set (edit AD_REDIRECT_URL in code)</div>`;
+            countdownDiv.innerHTML = `<div class="countdown-message">❌ Ad redirect link not set</div>`;
             return;
         }
         if (!FINAL_DOWNLOAD_URL || FINAL_DOWNLOAD_URL.trim() === "") {
-            countdownDiv.innerHTML = `<div class="countdown-message">❌ Final download link not set (edit FINAL_DOWNLOAD_URL)</div>`;
+            countdownDiv.innerHTML = `<div class="countdown-message">❌ Final download link not set</div>`;
             return;
         }
-        // Store flag before opening ad tab
         sessionStorage.setItem("pendingAdVisit", "true");
         window.open(AD_REDIRECT_URL, "_blank");
-        countdownDiv.innerHTML = `<div class="countdown-message">📢 Opened ad page. Come back here for automatic download in 5 seconds.</div>`;
+        countdownDiv.innerHTML = `<div class="countdown-message">📢 Opened ad page. Come back here for auto download in 5 seconds.</div>`;
     });
-
-    // Initialize page
+    
     applySettings();
-    // Clean any leftover session flag
     if (sessionStorage.getItem("pendingAdVisit")) sessionStorage.removeItem("pendingAdVisit");
 </script>
 </body>
